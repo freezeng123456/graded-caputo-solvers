@@ -1,0 +1,10 @@
+minimum chart/maximum chart -347.5
+accepted setup total 3.303593268353707e-07
+accepted 3.303593268353707e-07
+replay 2 1 cases 28 prefixes 56 worst 3.3035781021660395e-07 bound 3.303593268353707e-07
+replay 2 14 cases 28 prefixes 56 worst 9.913936242985604e-08 bound 5.608346179283394e-07
+replay 16 14 cases 28 prefixes 448 worst 3.3035781017395097e-07 bound 5.73475393520125e-07
+constructed chart boundary retained 4 dropped 4
+synthetic dropped chart plus scalar solve and inverse 1.1821469742163874e-16
+scalar edge 4 14 worst 5.404910385338395e-17 bound 7.762996805736044e-12
+scalar edge 128 14 worst 2.744674055586847e-16 bound 4.135035036238704e-09

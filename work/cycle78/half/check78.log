@@ -1,0 +1,5 @@
+n=1 gamma=1 max_prefix=1.486e-16 bound=7.1054e-15 M=1
+n=17 gamma=4 max_prefix=6.376e-16 bound=5.2942e-14 M=7.45094
+n=65 gamma=10 max_prefix=1.7669e-13 bound=2.323e-11 M=3269.4
+n=65 gamma=14 max_prefix=4.1074e-11 bound=2.9678e-09 M=417680
+edge coefficient max relative error in u=2.403

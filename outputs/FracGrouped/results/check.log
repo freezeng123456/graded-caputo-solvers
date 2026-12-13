@@ -1,0 +1,30 @@
+0 group prepare=0.391386 single=0.00126371 overall=0.0012861 application=0.000316479 max_bound=6.22381e-07 peak=99.0469 retained=9.12178e+06 lu=0.164843 solve=0.055578 residual=0.097891 design=0.005489 convert_and_check=0.027594 factors=7 k=58
+0 clark prepare=1.27144 single=0.001501 overall=0.0015792 application=0.000342875 max_bound=4.47432e-07 peak=112 retained=9.12178e+06 lu=0.985506 solve=0.054944 residual=0.085382 design=0.018318 convert_and_check=0.038798 factors=30 k=58
+0 separate prepare=0.031467 single=0.0297637 overall=0.0297637 application=0.000299375 max_bound=6.28368e-09 peak=72.125 retained=779012 lu=0.0262565 solve=0.00173875 residual=0.00215675 design=0 convert_and_check=0 factors=0 k=0
+0 paired prepare=1.52011 single=0.00141194 overall=0.00138251 application=0.00037984 max_bound=6.74708e-07 peak=96.6406 retained=8.49269e+06 lu=1.28372 solve=0.059274 residual=0.088985 design=0.001963 convert_and_check=0.032358 factors=55 k=54
+break even median and by run {'group': [13, 10, 14, 11], 'clark': [44, 28, 49, 29], 'paired': [53, 45, 62, 34]}
+0 0 [(1, 'separate'), (13, 'group')]
+0 1 [(1, 'separate'), (10, 'group'), (1725, 'paired')]
+0 2 [(1, 'separate'), (14, 'group')]
+0 3 [(1, 'separate'), (11, 'group'), (9945, 'paired')]
+1 group prepare=0.658072 single=0.00148422 overall=0.00150243 application=0.000318201 max_bound=6.67666e-07 peak=154.875 retained=1.8734e+07 lu=0.291192 solve=0.099257 residual=0.158451 design=0.00863 convert_and_check=0.040811 factors=7 k=58
+1 clark prepare=2.95583 single=0.00225229 overall=0.0023474 application=0.000556208 max_bound=4.77619e-07 peak=180.109 retained=1.8734e+07 lu=2.47352 solve=0.134592 residual=0.181513 design=0.016476 convert_and_check=0.061515 factors=30 k=58
+1 separate prepare=0.04351 single=0.0787471 overall=0.0787471 application=0.000583875 max_bound=1.94763e-08 peak=100.797 retained=1.60559e+06 lu=0.0691215 solve=0.00370363 residual=0.005165 design=0 convert_and_check=0 factors=0 k=0
+1 paired prepare=3.22743 single=0.00200357 overall=0.00196541 application=0.000436063 max_bound=7.16938e-07 peak=149.75 retained=1.7442e+07 lu=2.82831 solve=0.119777 residual=0.164674 design=0.002449 convert_and_check=0.039079 factors=55 k=54
+break even median and by run {'group': [8, 6, 9, 14], 'clark': [39, 21, 51, 39], 'paired': [42, 29, 46, 48]}
+1 0 [(1, 'separate'), (8, 'group')]
+1 1 [(1, 'separate'), (6, 'group'), (55777, 'clark')]
+1 2 [(1, 'separate'), (9, 'group')]
+1 3 [(1, 'separate'), (14, 'group'), (3127, 'clark')]
+grid 0 reference setup 4.552742333
+grid 0 unique 56 total 168
+clark 48 48 block [3.567688119410079e-07, 3.5676881194100793e-07] 13 applied [3.546859004879778e-07, 3.5468590048797786e-07] 8 max_ratio 0.7973698482276572
+group 48 48 block [5.067098924798972e-07, 5.067098924798973e-07] 7 applied [5.013472044366724e-07, 5.013472044366725e-07] 8 max_ratio 0.8141479085857782
+paired 48 48 block [5.225980302305241e-07, 5.225980302305242e-07] 0 applied [5.082774020612198e-07, 5.082774020612199e-07] 1 max_ratio 0.7745541222037577
+separate 24 24 block [7.573071249255071e-17, 7.573071249255072e-17] 4 applied [8.638467251150522e-17, 8.638467251150524e-17] 7 max_ratio 0.012002062597756534
+grid 1 reference setup 11.411152375000002
+grid 1 unique 56 total 168
+clark 48 48 block [4.7362880523947283e-07, 4.736288052394729e-07] 0 applied [4.536937396009454e-07, 4.5369373960094546e-07] 0 max_ratio 0.9916452306612712
+group 48 48 block [6.61598449795595e-07, 6.615984497955951e-07] 0 applied [6.333009301899463e-07, 6.333009301899464e-07] 0 max_ratio 0.990912589844312
+paired 48 48 block [7.099013037304268e-07, 7.099013037304269e-07] 0 applied [7.065276975130868e-07, 7.06527697513087e-07] 1 max_ratio 0.9901853905620951
+separate 24 24 block [1.2626716288619588e-16, 1.262671628861959e-16] 0 applied [8.08196247014498e-17, 8.081962470144982e-17] 3 max_ratio 0.010548671693703812

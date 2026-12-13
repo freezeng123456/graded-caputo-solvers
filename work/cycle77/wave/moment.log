@@ -1,0 +1,6 @@
+moment compression, multiplicities [ 5  1 12  1 17  1 17  1  9] ideal log tail 3.2768e-06, verified scalar 1.141947165e-08
+fictitious orthogonality 3.44e-13 1.75e-13
+max prefix rel 2.808e-10, spectral multiplier discrepancy 3.217e-13, spectral gain 5.485e-10
+moment compression, multiplicities [ 4  1  8  1 13  1 15  1 12  1  7] ideal log tail 1.0923e-07, verified scalar 6.546086288e-11
+fictitious orthogonality 8.27e-13 2.11e-13
+max prefix rel 1.754e-12, spectral multiplier discrepancy 1.94e-13, spectral gain 3.509e-12

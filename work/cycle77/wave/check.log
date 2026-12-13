@@ -1,0 +1,9 @@
+n 64, ω band [0.0164490475, 113.598104], trigonometric orthogonality 3.02e-13 1.75e-13
+direct CN orthogonality 1.84e-13 1.28e-13, dimension slack 4.75e-08 (actual norm 1.2e-08)
+PDE shape (169, 169) load rank 2 distinct physical steps 64
+1 groups, degrees [16] total 80, exact coefficient bound 2.299585071e-07
+fictitious orthogonality 6.92e-13 4.71e-13
+max prefix rel 9.638e-08, spectral multiplier discrepancy 3.066e-13, spectral gain 1.772e-07
+3 groups, degrees [7, 6, 6] total 83, exact coefficient bound 7.328906576e-08
+fictitious orthogonality 9.99e-13 3.22e-13
+max prefix rel 2.362e-08, spectral multiplier discrepancy 2.269e-13, spectral gain 6.339e-08

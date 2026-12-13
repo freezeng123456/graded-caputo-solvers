@@ -1,0 +1,7 @@
+NumPy 1.26.4 SciPy 1.13.1
+shift=0.0 nrhs=1 four distinct owned results, inputs unchanged
+shift=0.0 nrhs=2 four distinct owned results, inputs unchanged
+shift=18.5 nrhs=1 four distinct owned results, inputs unchanged
+shift=18.5 nrhs=2 four distinct owned results, inputs unchanged
+shift=31j nrhs=1 four distinct owned results, inputs unchanged
+shift=31j nrhs=2 four distinct owned results, inputs unchanged

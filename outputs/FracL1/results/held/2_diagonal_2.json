@@ -1,0 +1,1 @@
+{"status": "failure", "reason": "ArithmeticError('degree cap')", "case": 2, "mode": "diagonal", "rep": 2, "full": 0.03263299999999991, "wall": 0.03263370900000018, "rss": 61.375}

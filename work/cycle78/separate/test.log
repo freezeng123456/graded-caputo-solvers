@@ -1,0 +1,11 @@
+n=4 N=128 g=1 max_prefix=5.15918e-12 certificate=4.2791e-09
+n=4 N=128 g=10 max_prefix=4.06542e-12 certificate=6.32742e-09
+n=4 N=128 g=12 max_prefix=1.03753e-13 certificate=5.82046e-10
+n=2 N=128 g=14 max_prefix=1.57037e-09 certificate=2.9727e-07
+n=4 N=128 g=8 max_prefix=0 certificate=0
+n=4 N=32 g=3 max_prefix=2.09655e-11 certificate=6.25544e-09
+forced_refinements=29 max_prefix=2.64075e-16 certificate=6.74473e-15
+prefixes_checked=704 refused_incorrect_fallback=True
+timing 1 False {"setup": 0.0020610000000003126, "retained": 231728, "cpu": 0.0028050000000003905, "lu": 0.0, "solves": 0.0016999999999978144, "checks": 0.0005839999999945888, "loads": 0.0002820000000012257, "work_bytes": 11392, "output_bytes": 147456}
+timing 12 False {"setup": 0.000696000000000474, "retained": 49412, "cpu": 0.045086999999999655, "lu": 0.03984699999999835, "solves": 0.0024900000000016576, "checks": 0.0024569999999924583, "loads": 0.0005380000000032581, "work_bytes": 193708, "output_bytes": 147456}
+timing 12 True {"setup": 0.045999999999999375, "retained": 5883524, "cpu": 0.003606000000000442, "lu": 0.0, "solves": 0.0023199999999983234, "checks": 0.0008879999999980015, "loads": 0.0003980000000041173, "work_bytes": 11392, "output_bytes": 147456}

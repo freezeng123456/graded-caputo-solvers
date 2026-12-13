@@ -1,0 +1,4 @@
+First direct merge heuristic, no ODE initialization
+11 moments, no admissible merge accepting ordering and 2e-11 scaled residual at final 12 groups
+9 moments, verified scalar 1.141947165e-08
+7 moments, verified scalar 2.030927007e-06, rejected

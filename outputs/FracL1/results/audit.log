@@ -1,0 +1,67 @@
+0 local setup=0.104873 common=0.00221333 mixed=0.00232033 peak=67.3281 factors=7 bound=6.32394e-07 memory=1.60357e+06 dd=0 full=858624 grading=1 anchors=0 metric=1 checks=0 chart=0.000418 filters=0.000304 loads=0 correction=0 lu=0 factors_query=0 assembly=0.001513 refinements=0 solves=0 select=0
+0 cached setup=0.005717 common=0.02284 mixed=0.02284 peak=60.0781 factors=1 bound=1.20785e-08 memory=795368 dd=0 full=858624 grading=1 anchors=0 metric=0 checks=0.00410633 chart=0 filters=0 loads=0.00408067 correction=0 lu=0 factors_query=0 assembly=0 refinements=0 solves=0.0139567 select=0
+0 clark setup=0.319976 common=0.00311089 mixed=0.00293159 peak=69 factors=30 bound=4.54142e-07 memory=1.60357e+06 dd=0 full=858624 grading=1 anchors=0 metric=1 checks=0 chart=0.000567 filters=0.000391333 loads=0 correction=0 lu=0 factors_query=0 assembly=0.001728 refinements=0 solves=0 select=0
+break even 0 local [(5, inf), (2, inf), (4, inf), (13, inf)]
+break even 0 clark [(16, inf), (13, inf), (13, inf), (26, inf)]
+1 local setup=0.180787 common=0.00543867 mixed=0.00487574 peak=67.4375 factors=7 bound=6.33671e-07 memory=1.63092e+06 dd=0 full=858624 grading=10 anchors=0 metric=1.29275 checks=0 chart=0.00174867 filters=0.001378 loads=0 correction=0 lu=0 factors_query=0 assembly=0.00380167 refinements=0 solves=0 select=0
+1 cached setup=0.283663 common=0.0165753 mixed=0.0165753 peak=130.766 factors=64 bound=1.24362e-08 memory=4.14946e+07 dd=0 full=858624 grading=10 anchors=0 metric=0 checks=0.00270567 chart=0 filters=0 loads=0.00304633 correction=0 lu=0 factors_query=0 assembly=0 refinements=0 solves=0.0107783 select=0
+1 clark setup=0.513148 common=0.00413733 mixed=0.00518248 peak=69.375 factors=30 bound=5.8818e-07 memory=1.60357e+06 dd=0 full=858624 grading=10 anchors=0 metric=1.29275 checks=0 chart=0.000475667 filters=0.000252 loads=0 correction=0 lu=0 factors_query=0 assembly=0.00450733 refinements=0 solves=0 select=0
+1 stream setup=0.001601 common=0.311876 mixed=0.311876 peak=60.7656 factors=0 bound=1.24362e-08 memory=149348 dd=0 full=858624 grading=10 anchors=0 metric=0 checks=0.00884233 chart=0 filters=0 loads=0.006352 correction=0 lu=0.282713 factors_query=59 assembly=0 refinements=0 solves=0.0136833 select=0
+1 diagonal setup=0.275415 common=0.00570811 mixed=0.00531441 peak=68.9375 factors=7 bound=6.30435e-07 memory=1.9865e+06 dd=0 full=858624 grading=10 anchors=0 metric=34.6358 checks=0 chart=0.000450667 filters=0.000259333 loads=0 correction=0 lu=0 factors_query=0 assembly=0.00493533 refinements=0 solves=0 select=0
+break even 1 local [(1, inf), (18, inf), (2, inf), (1, inf)]
+break even 1 clark [(19, inf), (4, inf), (3, inf), (21, inf)]
+break even 1 diagonal [(1, inf), (12, inf), (2, inf), (1, inf)]
+2 local setup=0.141349 common=0.004334 mixed=0.006399 peak=74.3281 factors=7 bound=8.37231e-07 memory=2.81176e+06 dd=0 full=2.10496e+06 grading=14 anchors=0 metric=1.71615 checks=0 chart=0.000504333 filters=0.000397 loads=0 correction=0 lu=0 factors_query=0 assembly=0.00350933 refinements=0 solves=0 select=0
+2 cached setup=0.644929 common=0.0413027 mixed=0.0413027 peak=205.609 factors=92 bound=2.23955e-08 memory=1.12083e+08 dd=0 full=2.10496e+06 grading=14 anchors=0 metric=0 checks=0.00565167 chart=0 filters=0 loads=0.006832 correction=0 lu=0 factors_query=0 assembly=0 refinements=0 solves=0.0287677 select=0
+2 clark setup=0.673638 common=0.00689956 mixed=0.00710952 peak=81.3125 factors=31 bound=5.96453e-07 memory=2.81176e+06 dd=0 full=2.10496e+06 grading=14 anchors=0 metric=1.71615 checks=0 chart=0.000682333 filters=0.000323667 loads=0 correction=0 lu=0 factors_query=0 assembly=0.005171 refinements=0 solves=0 select=0
+2 stream setup=0.001014 common=0.994141 mixed=0.994141 peak=63.4062 factors=0 bound=2.23955e-08 memory=261196 dd=0 full=2.10496e+06 grading=14 anchors=0 metric=0 checks=0.0170283 chart=0 filters=0 loads=0.0118493 correction=0 lu=0.920622 factors_query=87 assembly=0 refinements=0 solves=0.044531 select=0
+failed 2 diagonal 0 ArithmeticError('degree cap') 0.06238799999999989 61.328125
+failed 2 diagonal 1 ArithmeticError('degree cap') 0.03483499999999995 61.46875
+failed 2 diagonal 2 ArithmeticError('degree cap') 0.03263299999999991 61.375
+break even 2 local [(1, inf), (1, inf), (1, inf), (1, inf)]
+break even 2 clark [(1, inf), (1, inf), (1, inf), (1, inf)]
+0 oracle 10.223812291999998
+grid 0 order 1 history 0 distinct so far 3
+grid 0 order 1 history 1 distinct so far 6
+grid 0 order 1 history 2 distinct so far 9
+grid 0 order 2/3 history 0 distinct so far 11
+grid 0 order 2/3 history 1 distinct so far 13
+grid 0 order 2/3 history 2 distinct so far 15
+grid 0 order 1/8 history 0 distinct so far 17
+grid 0 order 1/8 history 1 distinct so far 19
+grid 0 order 1/8 history 2 distinct so far 21
+distinct 0 21
+local 1728 1728 2.846697309391304e-07 2 0 6 0.45014631022347096
+cached 576 576 1.10682555313829e-10 0 0 62 0.009387194610798611
+clark 1728 1728 2.5423328685563094e-07 2 0 6 0.559809714943717
+1 oracle 2.4426832080000054
+grid 1 order 1 history 0 distinct so far 4
+grid 1 order 1 history 1 distinct so far 8
+grid 1 order 1 history 2 distinct so far 12
+grid 1 order 2/3 history 0 distinct so far 15
+grid 1 order 2/3 history 1 distinct so far 18
+grid 1 order 2/3 history 2 distinct so far 21
+grid 1 order 1/8 history 0 distinct so far 24
+grid 1 order 1/8 history 1 distinct so far 27
+grid 1 order 1/8 history 2 distinct so far 30
+distinct 1 30
+local 1728 1728 3.243930642317384e-07 2 1 6 0.5119264486886318
+cached 576 576 8.492179705073345e-11 0 0 63 0.006828607662569656
+clark 1728 1728 3.328416689914323e-07 2 0 1 0.565884382547554
+stream 576 576 8.492179705073345e-11 0 0 63 0.006828607662569656
+diagonal 1728 1728 1.0950939740743907e-08 2 0 1 0.017370446819205194
+2 oracle 12.830967458000032
+grid 2 order 1 history 0 distinct so far 3
+grid 2 order 1 history 1 distinct so far 6
+grid 2 order 1 history 2 distinct so far 9
+grid 2 order 2/3 history 0 distinct so far 11
+grid 2 order 2/3 history 1 distinct so far 13
+grid 2 order 2/3 history 2 distinct so far 15
+grid 2 order 1/8 history 0 distinct so far 17
+grid 2 order 1/8 history 1 distinct so far 19
+grid 2 order 1/8 history 2 distinct so far 21
+distinct 2 21
+local 2484 2484 2.656852152750236e-07 2 0 1 0.3173379780193067
+cached 828 828 1.0205864799634782e-10 0 2 91 0.008465801247329399
+clark 2484 2484 1.877671152235112e-07 2 0 1 0.3148063502730313
+stream 828 828 1.0205864799634782e-10 0 2 91 0.008465801247329399
