@@ -1,0 +1,88 @@
+{
+  "env": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "suite_5a_large_2d": [
+    {
+      "grid": "64x64",
+      "n_dofs": 4096,
+      "kappa": 88061.4,
+      "b3_s1_only_ms": 230.12,
+      "b4_3orders_ms": 647.69,
+      "b4_3orders_lu": 73,
+      "v7_setup_ms": 585.27,
+      "v7_3orders_total_ms": 676.28,
+      "v7_total_lu": 26,
+      "v7_3orders_certified": true,
+      "v7_s1_rel_diff_vs_b3": 2.2698804074922484e-08,
+      "v7_20q_total_ms": 1287.61,
+      "v7_20q_certified": "20/20",
+      "b4_20q_est_ms": 4204.62,
+      "b4_20q_est_lu": 480,
+      "speedup_3orders_vs_b4": 0.96,
+      "speedup_20q_vs_b4": 3.27
+    },
+    {
+      "grid": "128x128",
+      "n_dofs": 16384,
+      "kappa": 200157.7,
+      "b3_s1_only_ms": 958.53,
+      "b4_3orders_ms": 3885.92,
+      "b4_3orders_lu": 76,
+      "v7_setup_ms": 6339.24,
+      "v7_3orders_total_ms": 9664.63,
+      "v7_total_lu": 27,
+      "v7_3orders_certified": true,
+      "v7_s1_rel_diff_vs_b3": 5.561089932815859e-09,
+      "v7_20q_total_ms": 12233.15,
+      "v7_20q_certified": "20/20",
+      "b4_20q_est_ms": 25410.34,
+      "b4_20q_est_lu": 500,
+      "speedup_3orders_vs_b4": 0.4,
+      "speedup_20q_vs_b4": 2.08
+    }
+  ],
+  "suite_5b_3d_mg_vs_lu": [
+    {
+      "grid": "15^3",
+      "n_dofs": 3375,
+      "kappa": 2342.9,
+      "single_3d_splu_ms": 33.71,
+      "v7_splu_n_lu": 20,
+      "v7_splu_setup_ms": 1154.08,
+      "v7_splu_3orders_total_ms": 1207.12,
+      "v7_splu_certified": true,
+      "v7_mg_fine_lu": 0,
+      "v7_mg_setup_ms": 1677.46,
+      "v7_mg_3orders_total_ms": 1732.08,
+      "v7_mg_total_cg_steps": 279,
+      "v7_mg_certified": true,
+      "v7_mg_max_rf_bound": 7.632661250638504e-07,
+      "v7_mg_max_inexact_err": 1.4721354856159384e-07,
+      "v7_mg_max_rel_diff_vs_splu": 6.912926821584214e-08,
+      "speedup_mg_vs_splu_3orders": 0.7
+    },
+    {
+      "grid": "19^3",
+      "n_dofs": 6859,
+      "kappa": 3652.1,
+      "single_3d_splu_ms": 204.16,
+      "v7_splu_n_lu": 20,
+      "v7_splu_setup_ms": 5552.98,
+      "v7_splu_3orders_total_ms": 6583.13,
+      "v7_splu_certified": true,
+      "v7_mg_fine_lu": 0,
+      "v7_mg_setup_ms": 4415.27,
+      "v7_mg_3orders_total_ms": 6286.91,
+      "v7_mg_total_cg_steps": 571,
+      "v7_mg_certified": true,
+      "v7_mg_max_rf_bound": 3.6479642563908047e-07,
+      "v7_mg_max_inexact_err": 2.828004967674622e-07,
+      "v7_mg_max_rel_diff_vs_splu": 6.176284690083544e-08,
+      "speedup_mg_vs_splu_3orders": 1.05
+    }
+  ],
+  "total_elapsed_s": 38.89
+}
